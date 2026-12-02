@@ -1,35 +1,26 @@
 # Data Cleaning Bootcamp
 
-**Guided data science coursework & practical notebooks** · Python · NumPy · pandas · Matplotlib · Seaborn
+**Python · NumPy · pandas · Matplotlib · Seaborn**
 
-This repository collects the foundational exercises I practiced while learning Python for data science. It focuses on programming, numerical computing, tabular data manipulation and visualization.
-
-**Scope and ownership:** These are guided learning exercises, not independently designed projects.
+I worked through these notebooks while learning the foundations of Python and data science. My exercises cover programming, numerical computing, DataFrame operations and data visualization.
 
 ## Topics
 
-| Area | Contents |
+| Area | Topics |
 | --- | --- |
-| [Python](python/) | Control flow, functions, exceptions, map, filter and lambda expressions |
-| [NumPy](numpy/) | Arrays, indexing, numerical operations and practice exercises |
-| [pandas](pandas/) | DataFrames, filtering, aggregation, joins and tabular data manipulation |
-| [Data visualization](data_visualization/) | Matplotlib and Seaborn exercises |
+| [Python](python/) | Control flow, functions, exceptions, map, filter and lambda |
+| [NumPy](numpy/) | Arrays, indexing and numerical operations |
+| [pandas](pandas/) | Filtering, aggregation, joins and DataFrame manipulation |
+| [Data visualization](data_visualization/) | Matplotlib and Seaborn |
 
 ## Related studies
 
-The overlapping EDA and cleaning notebooks have been consolidated into their dedicated repositories:
+- [Exploratory Data Analysis](https://github.com/sremresimsek/exploratory-data-analysis)
+- [Feature Engineering & Cleaning](https://github.com/sremresimsek/feature-engineering-and-cleaning)
+- [Data Preprocessing](https://github.com/sremresimsek/data_preprocessing)
 
-- [Exploratory Data Analysis](https://github.com/sremresimsek/exploratory-data-analysis) — MPG and Wine Quality
-- [Feature Engineering & Cleaning](https://github.com/sremresimsek/feature-engineering-and-cleaning) — Cafe Sales and Titanic
-- [Data Preprocessing](https://github.com/sremresimsek/data_preprocessing) — missing values, outliers and transformations
+## Running the notebooks
 
-## Getting started
+Create a virtual environment, install the dependencies with `python -m pip install -r requirements.txt`, and start Jupyter with `python -m jupyter notebook`.
 
-1. Create and activate a Python virtual environment.
-2. Install dependencies: `python -m pip install -r requirements.txt`.
-3. Open Jupyter: `python -m jupyter notebook`.
-4. Run each notebook from its own directory so relative dataset paths resolve correctly.
-
-## Data and reproducibility
-
-The notebooks were run locally during the cleanup using Python 3.12. Dependency versions are not locked, so results may vary in other environments. See [DATA_SOURCES.md](DATA_SOURCES.md) for dataset provenance and privacy limitations.
+For exercises that read local CSV files, restore the original course datasets in the locations listed in [DATA_SOURCE.md](DATA_SOURCE.md) before running the notebook. The notebooks were previously run locally with Python 3.12; dependency versions are not pinned.
